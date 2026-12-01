@@ -4,20 +4,20 @@
     <title>Goat Life</title>
     <link>https://raw.githubusercontent.com/sameerkishore/goat-life-releases/main/appcast.xml</link>
     <item>
-      <title>Goat Life 0.8.0</title>
-      <pubDate>Tue, 01 Dec 2026 07:36:35 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <title>Goat Life 0.8.1</title>
+      <pubDate>Tue, 01 Dec 2026 11:54:31 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Your goat has started dressing up. It's not vain about it. Mostly.</p>
+      <description><![CDATA[<p>Your goat now takes orders. Mostly.</p>
 <ul>
-<li><b>Things to wear.</b> Hats and glasses turn up as you go: a bow after your first week together, a flower crown from all that grazing, the odd find up on a window, and seasonal ones like a Santa hat in December. When it finds something, it tries it on and asks whether to keep it on.</li>
-<li><b>Birthdays.</b> Your goat wears a cake on its own birthday, the day you met. Tell it yours (just the day and month) and it'll wear a party hat for you too.</li>
-<li><b>Pick a coat.</b> Cream, caramel, grey, brown or black. Choose one when you first meet, and change it whenever you like. No unlocking, no grinding.</li>
-<li><b>A Collection tab.</b> A new tab in Settings for changing its coat, dressing it up and seeing what's still out there. Hover over anything not found yet to see how to get it.</li>
+<li><b>Just ask.</b> Type what you want in the chat box: "go eat some grass", "show me a jump", "dig a hole", "come here", "take a nap", "go to bed". It does it, sometimes with a remark you didn't ask for.</li>
+<li><b>Moods have opinions.</b> Now and then, in a low mood, it'll say no. Never more than twice in a row, though. Ask a third time and it gives in, with a sigh.</li>
+<li><b>Peace and quiet.</b> "Don't disturb me for 20 minutes" and it keeps its thoughts to itself until then (timers still ring). It never refuses this one; it knows when it's beaten.</li>
+<li><b>No AI needed.</b> Commands work even without an AI picked. With one, it answers in its own voice.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/sameerkishore/goat-life-releases/releases/download/v0.8.0/GoatLife-0.8.0.dmg"
-                 type="application/octet-stream" sparkle:edSignature="7NJqJAD6tdWzN9jJjZ/2KT0esztZ7VLEr9L6kSyKt6GW62/TaP5VUkWwL4qGMiPZq/YD1bBhoOQzG/UaSfcbDQ==" length="3675733" />
+      <enclosure url="https://github.com/sameerkishore/goat-life-releases/releases/download/v0.8.1/GoatLife-0.8.1.dmg"
+                 type="application/octet-stream" sparkle:edSignature="4GtpFz+oZ/wIXO0FFHmrI2JZYLsOxNprsjrCgF21UWkZVy1okWP08cj9Y5SRJtsU8x87ShwIQJ+fKqkxs4adDw==" length="3741719" />
     </item>
   </channel>
 </rss>
